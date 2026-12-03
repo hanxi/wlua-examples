@@ -102,3 +102,7 @@ curl -fsS http://127.0.0.1:8081/ticks
 sleep 1
 curl -fsS http://127.0.0.1:8081/ticks
 ```
+
+## 自动测试
+
+向 `main` 推送或创建 PR 时，GitHub Actions 会在 Linux 上测试全部七个示例。将 `wlua` 加入 `PATH` 后，也可以在本地运行 `python3 tests/smoke.py` 执行相同的 HTTP 检查。

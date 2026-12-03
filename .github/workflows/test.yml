@@ -1,0 +1,37 @@
+name: Examples
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: HTTP smoke tests
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Check out wlua
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          repository: hanxi/wlua
+          ref: a2ecc964200f6921dc6c65a679d38645136b1293
+          path: framework
+          persist-credentials: false
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y autoconf build-essential libssl-dev
+
+      - name: Install wlua and test the examples
+        run: |
+          make -j2 -C framework install WLUA_HOME="$RUNNER_TEMP/wlua" WLUA_BIN="$RUNNER_TEMP/bin/wlua"
+          PATH="$RUNNER_TEMP/bin:$PATH" python3 tests/smoke.py

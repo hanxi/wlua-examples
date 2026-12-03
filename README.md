@@ -102,3 +102,7 @@ curl -fsS http://127.0.0.1:8081/ticks
 sleep 1
 curl -fsS http://127.0.0.1:8081/ticks
 ```
+
+## Automated tests
+
+GitHub Actions runs all seven examples on Linux for pushes to `main` and pull requests. With `wlua` on your `PATH`, run `python3 tests/smoke.py` to run the same HTTP checks locally.
