@@ -1,5 +1,7 @@
 # wlua examples
 
+These applications require the Lua-based wlua CLI and work on Linux and native Windows. Run the commands from each example directory. In PowerShell, use `curl.exe` for the curl examples.
+
 [简体中文](README_zh.md)
 
 Install [wlua](https://github.com/hanxi/wlua) and put the `wlua` command on your `PATH`. Each sample listens on `127.0.0.1:8081`. If you installed the framework to a custom directory, set `WLUA_DIR` to that directory before running the sample. It defaults to `/usr/local/wlua`.

@@ -1,5 +1,7 @@
 # wlua 示例
 
+这些示例使用 Lua 版 wlua CLI，可在 Linux 和原生 Windows 上运行。请在各示例目录内执行命令。PowerShell 中请用 `curl.exe` 执行文档里的 curl 命令。
+
 [English](README.md)
 
 先安装 [wlua](https://github.com/hanxi/wlua)，并确保 `PATH` 中有 `wlua` 命令。每个示例都监听 `127.0.0.1:8081`。如果框架安装到了自定义目录，运行示例前请将 `WLUA_DIR` 设为该目录，默认值为 `/usr/local/wlua`。
