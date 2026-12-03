@@ -4,7 +4,7 @@
 
 [English](README.md)
 
-先安装 [wlua](https://github.com/hanxi/wlua)，并确保 `PATH` 中有 `wlua` 命令。每个示例都监听 `127.0.0.1:8081`。如果框架安装到了自定义目录，运行示例前请将 `WLUA_DIR` 设为该目录，默认值为 `/usr/local/wlua`。
+先安装 [wlua](https://github.com/hanxi/wlua)，并确保 `PATH` 中有 `wlua` 命令。每个示例都监听 `127.0.0.1:8081`。
 
 在示例仓库根目录执行以下命令。第一个请求返回 `Hello wlua!`。
 

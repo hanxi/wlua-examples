@@ -4,7 +4,7 @@ These applications require the Lua-based wlua CLI and work on Linux and native W
 
 [简体中文](README_zh.md)
 
-Install [wlua](https://github.com/hanxi/wlua) and put the `wlua` command on your `PATH`. Each sample listens on `127.0.0.1:8081`. If you installed the framework to a custom directory, set `WLUA_DIR` to that directory before running the sample. It defaults to `/usr/local/wlua`.
+Install [wlua](https://github.com/hanxi/wlua) and put the `wlua` command on your `PATH`. Each sample listens on `127.0.0.1:8081`.
 
 Run the following commands from the examples repository. The first request returns `Hello wlua!`.
 
