@@ -100,6 +100,9 @@ class Examples(unittest.TestCase):
             for route, asset in (("/readme.txt", "readme.txt"), ("/report", "readme.txt"),
                                  ("/files/hello.txt", "assets/hello.txt")):
                 self.assertEqual(self.request(port, route)[1], (app / "static" / asset).read_bytes())
+            contents = b"first\r\nsecond\x1a\x00"
+            (app / "static/assets/raw.bin").write_bytes(contents)
+            self.assertEqual(self.request(port, "/files/raw.bin")[1], contents)
 
     def test_cookies(self):
         with running_app("cookies") as (_, port):
